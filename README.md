@@ -73,10 +73,10 @@ These results do not establish that a one-feature model is generally better. The
 ## Visualization
 
 The model comparison chart is saved at:
-
+![Model Comparison](reports/figures/model_comparison.png)
 ```text
 reports/figures/model_comparison.png
-![Model Comparison](reports/figures/model_comparison.png)
+
 ```
 
 ## Setup
