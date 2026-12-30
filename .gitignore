@@ -1,0 +1,23 @@
+# Virtual Environments
+.venv/
+venv/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# Environment variables and secrets
+.env
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Local test outputs
+review_output/
+
+# Backup notebooks
+*_backup.ipynb
