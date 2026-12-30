@@ -39,7 +39,6 @@ predictive-maintenance-ml-foundations/
 ├── reports/
 │   └── figures/
 │       └── model_comparison.png
-├── src/
 ├── .gitignore
 ├── requirements.txt
 └── README.md
@@ -77,6 +76,7 @@ The model comparison chart is saved at:
 
 ```text
 reports/figures/model_comparison.png
+![Model Comparison](reports/figures/model_comparison.png)
 ```
 
 ## Setup
